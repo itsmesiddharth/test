@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Weather — Frontend</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Simple Weather</h1>
+      <p class="tag">Search any city or use your location</p>
+    </header>
+
+    <section class="controls">
+      <div class="input-row">
+        <input id="cityInput" type="text" placeholder="Enter city name (e.g. London)" aria-label="City name" />
+        <button id="searchBtn" class="btn">Search</button>
+        <button id="locBtn" class="btn ghost">Use my location</button>
+      </div>
+      <div class="apikey-row">
+        <label for="apiKeyInput">OpenWeather API key</label>
+        <input id="apiKeyInput" placeholder="Paste your API key and press Save" aria-label="API key" />
+        <button id="saveKeyBtn" class="btn small">Save</button>
+        <button id="clearKeyBtn" class="btn small ghost">Clear</button>
+      </div>
+    </section>
+
+    <section id="status" class="status" aria-live="polite"></section>
+
+    <section id="weatherCard" class="card hidden">
+      <div class="card-left">
+        <img id="weatherIcon" src="" alt="weather icon" />
+        <div class="temp">
+          <span id="tempVal"></span>
+          <small>°C</small>
+        </div>
+      </div>
+      <div class="card-right">
+        <h2 id="cityName"></h2>
+        <p id="desc" class="muted"></p>
+        <ul class="meta">
+          <li>Humidity: <span id="humidity"></span>%</li>
+          <li>Wind: <span id="wind"></span> m/s</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Powered by OpenWeatherMap • No backend required (enter your API key)</p>
+    </footer>
+  </main>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
